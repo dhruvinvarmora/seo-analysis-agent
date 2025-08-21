@@ -64,6 +64,4 @@ venv\Scripts\activate
 pip install -r requirements.txt
 
 ▶️ How to Run
-Run the main script with a target URL:
-
 python run_analysis.py https://example.com
